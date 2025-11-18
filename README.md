@@ -69,7 +69,7 @@ abcd efgh ijkl mnop
 
 Essa é a senha que você usa no Python:
 
-SENHA = "abcd efgh ijkl mnop"
+SENHA = "abcdefghijklmnop"
 
 Escolha: Windows Computer
 (se estiver em português aparece Computador Windows)
